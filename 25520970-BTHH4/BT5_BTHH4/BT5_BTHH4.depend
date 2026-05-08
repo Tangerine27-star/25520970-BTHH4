@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1778173129 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt5_bthh4\src\main.cpp
+	<iostream>
+	"../include/DaThuc.h"
+	<bits/stdc++.h>
+
+1777827204 c:\users\admin\onedrive\máy tính\oop-bthh4\bt5_bthh4\include\dathuc.h
+	<iostream>
+	<vector>
+
+1778172081 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt5_bthh4\src\dathuc.cpp
+	"../include/DaThuc.h"
+	<iostream>
+	<bits/stdc++.h>
+

@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1778245609 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt4_bthh4\src\date.cpp
+	"../include/Date.h"
+	<iostream>
+	<cmath>
+
+1777796208 c:\users\admin\onedrive\máy tính\oop-bthh4\bt4_bthh4\include\date.h
+	<iostream>
+
+1778245317 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt4_bthh4\src\main.cpp
+	<iostream>
+	"../include/Date.h"
+

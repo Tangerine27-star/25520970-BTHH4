@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1778165781 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt6_bthh4\src\main.cpp
+	<iostream>
+	"../include/Vector.h"
+
+1778165793 c:\users\admin\onedrive\máy tính\oop-bthh4\bt6_bthh4\include\vector.h
+	<iostream>
+	<vector>
+
+1778165781 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt6_bthh4\src\vector.cpp
+	"../include/Vector.h"
+	<iostream>
+	<vector>
+	<cmath>
+

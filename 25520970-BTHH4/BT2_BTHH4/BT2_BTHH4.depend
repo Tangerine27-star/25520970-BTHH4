@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1778170548 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt2_bthh4\src\main.cpp
+	<iostream>
+	"../include/PhanSo.h"
+
+1777560276 c:\users\admin\onedrive\máy tính\oop-bthh4\bt2_bthh4\include\phanso.h
+	<iostream>
+
+1777565697 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt2_bthh4\src\phanso.cpp
+	"../include/PhanSo.h"
+	<iostream>
+	<cmath>
+

@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1777737776 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt3_bthh4\src\main.cpp
+	<iostream>
+	"../include/ThoiGian.h"
+
+1778247241 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt3_bthh4\src\thoigian.cpp
+	"../include/ThoiGian.h"
+	<iostream>
+	<bits/stdc++.h>
+
+1777737701 c:\users\admin\onedrive\máy tính\oop-bthh4\bt3_bthh4\include\thoigian.h
+	<iostream>
+

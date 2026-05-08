@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1778168151 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt7_bthh4\src\main.cpp
+	"../include/MaTrix.h"
+	<iostream>
+	<vector>
+
+1778168150 c:\users\admin\onedrive\máy tính\oop-bthh4\bt7_bthh4\include\matrix.h
+	<iostream>
+	<vector>
+
+1778168151 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt7_bthh4\src\matrix.cpp
+	"../include/MaTrix.h"
+	<iostream>
+	<vector>
+	<cmath>
+

@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1777399934 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt1_bthh4\src\main.cpp
+	<iostream>
+	<bits/stdc++.h>
+	"../include/SoPhuc.h"
+
+1778163842 source:c:\users\admin\onedrive\máy tính\oop-bthh4\bt1_bthh4\src\sophuc.cpp
+	"../include/SoPhuc.h"
+	<iostream>
+	<bits/stdc++.h>
+
+1777399705 c:\users\admin\onedrive\máy tính\oop-bthh4\bt1_bthh4\include\sophuc.h
+	<iostream>
+
