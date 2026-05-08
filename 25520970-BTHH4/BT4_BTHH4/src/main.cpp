@@ -17,9 +17,9 @@ int main(){
     else{
     cout << "Thoi gian sau khi cong t ngay la: " << a + t << endl;
     cout << "Thoi gian sau khi tru t ngay la: " << a - t << endl;
+    }
     cout << "Thoi gian sau khi cong 1 ngay la: " << ++a << endl;
     cout << "Thoi gian sau khi tru 1 ngay la: " << --a << endl;
-    }
     cout << "Nhap ngay thang nam thu hai vao day: ";
     cin >> b;
     if (!b.KiemTra()){
